@@ -1,0 +1,40 @@
+# Local data and images
+synthetic_data/
+checkpoints/
+demo_checkpoints/
+data/
+dataset/
+datasets/
+images/
+test_images/
+train/
+val/
+*.jpg
+*.jpeg
+*.png
+*.bmp
+*.tif
+*.tiff
+
+# Model weights and large files
+*.pth
+*.pt
+*.pkl
+*.h5
+*.onnx
+*.weights
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+
+# Environment
+.env
+.venv
+venv/
